@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/calculadora.js"></script>
+</head>
+<body>
+    <div id="fondo">
+   <h1>Calculadora de IMC</h1>
+   <div id="contenido">
+    <label for="txtPeso">Peso</label>
+    <input type="text" placeholder="Escribe en kg" id="txtPeso">
+    <label for="txtAltura">Altura</label>
+    <input type="text" placeholder="escribe en metro y pon decimales con ." id="txtAltura"> 
+    <input type="submit" value="Calcular" id="btnCalcular">
+    <br>
+   
+<img src="img/imc.png">
+
+<br>
+<div>
+    <h3>Indice de masa corporal:</h3>
+    <span id="resultadoIMC">
+    
+    </span>
+</div>
+</div>
+<div display="none" class="consejos" id="bajo-peso">
+    <h3>Consejos:</h3>
+    <ul>
+        <li>Si estás comiendo poco busca ayuda médica o un nutricionista</li>
+        <li>Intenta comer mas proteina e hidratos de carbono</li>
+        <li>Mantén una vida activa y saludable e intenta comer mas grasas saludables</li>
+    </ul>
+
+    
+</div>
+<div display="none" class="consejos" id="normal-peso">
+    <h3>Consejos:</h3>
+        <ul>
+            <li>Evita la vida sedentaria</li>
+            <li>Practica algun deporte que te guste</li>
+            <li>Complementa tu alimentacion con alimentos saludables</li>
+            <li>bebe mucha agua</li>
+        </ul>
+    
+</div>
+<div display="none" class="consejos" id="alto-peso">
+    <h3>Consejos:</h3>
+        <ul>
+            <li>Busca a un médico</li>
+            <li>Empieza poco a poco a hacer ejercicio con asistencia de un especialista</li>
+            <li>Evita los alimentos altos en grasas por su seguridad</li>
+        </ul>
+    
+</div>
+</div>
+<script src="js/calculadora.js"></script>
+
+
+</body>
+
+
+</html>
